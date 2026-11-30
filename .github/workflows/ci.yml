@@ -17,6 +17,6 @@ jobs:
     permissions:
       contents: read
       security-events: write
-    uses: avkExplorer/avk-platform/.github/workflows/ci.yml@e06c5051c6cdbff8064327f1ce1eb57cfac750f3
+    uses: avkExplorer/avk-platform/.github/workflows/ci.yml@cac8e8d9634c3761a198f1d0e1064140e435c167
     with:
       coverage-minimum: "0.70"
