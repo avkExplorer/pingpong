@@ -18,7 +18,7 @@
 		<!-- Line-coverage gate enforced by `mvn verify` (the pipeline's coverage threshold). -->
 		<coverage.minimum>0.70</coverage.minimum>
 		<jacoco.version>0.8.16</jacoco.version>
-		<rest-assured.version>6.3.0</rest-assured.version>
+		<rest-assured.version>7.0.0</rest-assured.version>
 	</properties>
 	<dependencies>
 		<dependency>
